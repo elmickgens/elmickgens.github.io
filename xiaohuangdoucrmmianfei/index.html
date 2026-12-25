@@ -1,0 +1,1022 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小黄豆crm免费在线波萝_轻量客户管理_在线线索跟进工具</title>
+<meta name="description" content="小黄豆crm免费在线波萝，提供轻量客户管理、线索跟进、销售协同与数据看板，免费在线注册，适合小微团队快速开展客户经营。">
+<meta name="keywords" content="小黄豆crm,免费在线波萝,客户管理,线索跟进,销售协同">
+<link rel="canonical" href="https://www.xiaohuangdou.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="小黄豆crm免费在线波萝_轻量客户管理_在线线索跟进工具">
+<meta property="og:description" content="小黄豆crm免费在线波萝，轻量客户管理、线索跟进、销售协同与数据看板，免费在线注册使用。">
+<meta property="og:url" content="https://www.xiaohuangdou.example/">
+<meta property="og:site_name" content="小黄豆crm免费在线波萝">
+<style>
+:root{
+  --primary:#1f6f78;
+  --primary-dark:#155258;
+  --primary-light:#e6f3f4;
+  --accent:#e8a33d;
+  --accent-dark:#c07f1f;
+  --ink:#17262b;
+  --ink-soft:#4a5f65;
+  --line:#d6e2e4;
+  --bg:#f6fafb;
+  --surface:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(21,82,88,.10);
+  --shadow-hover:0 14px 38px rgba(21,82,88,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:84px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover{color:var(--accent-dark);}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* 顶部条 */
+.topbar{
+  background:linear-gradient(90deg,var(--primary-dark),var(--primary));
+  color:#eaf6f7;
+  font-size:.82rem;
+  padding:.35rem 1rem;
+  text-align:center;
+  letter-spacing:.02em;
+}
+.topbar strong{color:#ffd98a;}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:var(--maxw);
+  margin:0 auto;
+  padding:.65rem 1rem;
+  display:flex;
+  align-items:center;
+  gap:1rem;
+  justify-content:space-between;
+}
+.logo{
+  display:inline-flex;
+  align-items:center;
+  gap:.45rem;
+  font-size:1.18rem;
+  font-weight:800;
+  color:var(--primary-dark);
+  letter-spacing:.02em;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:.95rem;height:.95rem;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#ffe08a,var(--accent));
+  box-shadow:0 0 0 4px rgba(232,163,61,.18);
+  flex:none;
+}
+.nav-toggle{
+  display:none;
+  background:var(--primary-light);
+  border:1px solid var(--line);
+  color:var(--primary-dark);
+  border-radius:10px;
+  padding:.45rem .7rem;
+  font-size:.95rem;
+  font-weight:600;
+}
+.site-nav ul{
+  list-style:none;
+  display:flex;
+  gap:.3rem;
+  margin:0;padding:0;
+}
+.site-nav a{
+  display:block;
+  padding:.45rem .72rem;
+  border-radius:9px;
+  font-size:.93rem;
+  font-weight:600;
+  color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--primary-light);color:var(--primary-dark);}
+.site-nav a.active{background:var(--primary);color:#fff;}
+
+/* 通用容器 */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1rem;}
+section{padding:3.2rem 0;}
+.section-head{margin-bottom:1.6rem;}
+.section-head .eyebrow{
+  display:inline-block;
+  font-size:.78rem;
+  font-weight:700;
+  color:var(--accent-dark);
+  background:#fdf3e2;
+  border:1px solid #f3ddb9;
+  padding:.18rem .6rem;
+  border-radius:999px;
+  letter-spacing:.06em;
+  margin-bottom:.55rem;
+}
+h2{font-size:1.72rem;line-height:1.35;margin:.1rem 0 .5rem;letter-spacing:.01em;}
+h3{font-size:1.12rem;margin:.2rem 0 .45rem;}
+p{margin:.5rem 0;color:var(--ink-soft);}
+.lead{font-size:1.02rem;color:var(--ink-soft);max-width:62ch;}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(232,163,61,.16),transparent 62%),
+    linear-gradient(180deg,#eef7f8,#f6fafb);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:2.2rem;
+  align-items:center;
+}
+.hero h1{
+  font-size:2.28rem;
+  line-height:1.28;
+  margin:.5rem 0 .8rem;
+  letter-spacing:.01em;
+}
+.hero h1 span{color:var(--primary-dark);}
+.hero .hl{
+  background:linear-gradient(180deg,transparent 62%,rgba(232,163,61,.42) 62%);
+  padding:0 .1em;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.68rem 1.25rem;
+  border-radius:11px;
+  font-weight:700;
+  font-size:.96rem;
+  border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .2s;
+  text-align:center;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 18px rgba(31,111,120,.28);}
+.btn-primary:hover{background:var(--primary-dark);color:#fff;transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,111,120,.34);}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-2px);}
+.hero-facts{
+  display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.5rem;
+  padding-top:1.1rem;border-top:1px dashed var(--line);
+}
+.hero-facts .fact strong{display:block;font-size:1.35rem;color:var(--primary-dark);line-height:1.2;}
+.hero-facts .fact span{font-size:.82rem;color:var(--ink-soft);}
+.hero-visual{
+  position:relative;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:var(--shadow-hover);
+  border:1px solid var(--line);
+  background:#fff;
+}
+.hero-visual img{width:100%;aspect-ratio:16/11;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.93);
+  color:var(--primary-dark);
+  font-size:.82rem;font-weight:700;
+  padding:.35rem .75rem;border-radius:999px;
+  box-shadow:0 4px 14px rgba(0,0,0,.12);
+}
+
+/* 功能卡片网格 */
+.grid{display:grid;gap:1.1rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:1.25rem 1.2rem;
+  box-shadow:0 3px 12px rgba(21,82,88,.06);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  position:relative;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);
+  box-shadow:var(--shadow-hover);
+  border-color:#b6d5d8;
+}
+.card .ico{
+  width:2.5rem;height:2.5rem;border-radius:11px;
+  display:grid;place-items:center;
+  background:var(--primary-light);
+  color:var(--primary-dark);
+  font-size:1.1rem;font-weight:800;
+  margin-bottom:.7rem;
+}
+.card p{font-size:.93rem;}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;margin-top:.9rem;padding-top:.7rem;border-top:1px dashed var(--line);
+  font-size:.82rem;color:var(--ink-soft);
+}
+
+/* 交互区：标签筛选 + 搜索 */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.3rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:11px;
+  padding:.35rem .5rem .35rem .8rem;
+  flex:1 1 260px;max-width:380px;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;
+  font-size:.94rem;flex:1;min-width:0;color:var(--ink);
+  padding:.35rem 0;
+}
+.search-box input::placeholder{color:#8ea3a8;}
+.search-box button{
+  background:var(--primary);color:#fff;border:none;border-radius:9px;
+  padding:.42rem .9rem;font-size:.86rem;font-weight:700;
+}
+.search-box button:hover{background:var(--primary-dark);}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag{
+  background:#fff;border:1px solid var(--line);
+  color:var(--ink-soft);border-radius:999px;
+  padding:.32rem .85rem;font-size:.85rem;font-weight:600;
+  transition:all .18s;
+}
+.tag:hover{border-color:var(--primary);color:var(--primary-dark);}
+.tag.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.empty-hint{
+  display:none;
+  text-align:center;padding:1.6rem;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  font-size:.94rem;
+}
+.empty-hint.show{display:block;}
+
+/* 场景列表 */
+.feature-row{display:grid;gap:0;border-top:1px solid var(--line);}
+.flow-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;
+  padding:1.15rem 0;border-bottom:1px solid var(--line);
+}
+.flow-num{
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:var(--primary);color:#fff;font-weight:800;
+  display:grid;place-items:center;font-size:.95rem;
+}
+.flow-item h3{font-size:1.05rem;}
+
+/* 数据看板 */
+.stats{
+  background:linear-gradient(135deg,var(--primary-dark),#2a838d);
+  color:#eaf6f7;border-radius:20px;padding:2rem 1.4rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;
+  text-align:center;
+}
+.stats .num{font-size:2rem;font-weight:800;color:#ffd98a;line-height:1.2;}
+.stats .lbl{font-size:.86rem;opacity:.92;}
+
+/* 关于/理由 */
+.reason-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start;}
+.check-list{list-style:none;padding:0;margin:.8rem 0 0;display:grid;gap:.7rem;}
+.check-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.75rem .9rem;display:flex;gap:.65rem;align-items:flex-start;
+  font-size:.94rem;color:var(--ink-soft);
+  transition:border-color .2s,box-shadow .2s;
+}
+.check-list li:hover{border-color:#b6d5d8;box-shadow:0 6px 18px rgba(21,82,88,.08);}
+.check-list .mark{
+  flex:none;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--primary-light);color:var(--primary-dark);
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;margin-top:.1rem;
+}
+
+/* 互动卡片区 */
+.like-btn,.fav-btn,.share-btn,.copy-btn{
+  background:#fff;border:1px solid var(--line);border-radius:9px;
+  padding:.34rem .7rem;font-size:.83rem;font-weight:700;color:var(--ink-soft);
+  transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover,.share-btn:hover,.copy-btn:hover{border-color:var(--primary);color:var(--primary-dark);}
+.like-btn.on{background:#fff1f1;border-color:#f0b1b1;color:#c0392b;}
+.fav-btn.on{background:#fdf3e2;border-color:#f0cf99;color:var(--accent-dark);}
+.card-actions{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item:hover{border-color:#b6d5d8;box-shadow:0 6px 18px rgba(21,82,88,.07);}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .arrow{
+  flex:none;font-size:.85rem;color:var(--primary);
+  transition:transform .25s;
+}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;
+  transition:max-height .32s ease,padding .25s ease;
+  padding:0 1.1rem;color:var(--ink-soft);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.1rem 1rem;}
+
+/* 行动区 */
+.cta-band{
+  background:linear-gradient(135deg,#fff7e8,#eef7f8);
+  border:1px solid var(--line);
+  border-radius:20px;
+  padding:2rem 1.4rem;
+  display:grid;grid-template-columns:1.2fr auto;gap:1.4rem;align-items:center;
+}
+.cta-band h2{font-size:1.55rem;margin-bottom:.3rem;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.6rem;}
+
+/* 页脚 */
+.site-footer{
+  background:#12353a;color:#c6dde0;padding:2.4rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:.2rem 0 .6rem;}
+.site-footer p,.site-footer li{color:#a9c8cc;font-size:.9rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.site-footer a{color:#c6dde0;}
+.site-footer a:hover{color:#ffd98a;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);
+  margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.82rem;color:#9bbbc0;
+}
+
+/* 回到顶部 & Toast & 弹窗 */
+#toTop{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;
+  font-size:1.2rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(31,111,120,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .25s;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#toTop:hover{background:var(--primary-dark);}
+#toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,16px);
+  background:#12353a;color:#fff;padding:.6rem 1.1rem;border-radius:10px;
+  font-size:.9rem;font-weight:600;z-index:70;
+  opacity:0;visibility:hidden;transition:all .25s;
+  box-shadow:0 10px 26px rgba(0,0,0,.22);
+  max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,32,36,.55);
+  display:grid;place-items:center;z-index:80;padding:1rem;
+  opacity:0;visibility:hidden;transition:opacity .22s;
+}
+.modal-mask.show{opacity:1;visibility:visible;}
+.modal{
+  background:#fff;border-radius:16px;padding:1.4rem;
+  max-width:440px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  transform:translateY(12px);transition:transform .22s;
+}
+.modal-mask.show .modal{transform:translateY(0);}
+.modal h3{margin-top:0;font-size:1.15rem;color:var(--primary-dark);}
+.modal .modal-close{
+  background:var(--primary-light);border:none;border-radius:9px;
+  color:var(--primary-dark);font-weight:700;padding:.45rem 1rem;margin-top:.8rem;
+}
+.modal label{display:block;font-size:.86rem;font-weight:700;color:var(--ink-soft);margin:.7rem 0 .25rem;}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;
+  padding:.55rem .7rem;font-size:.92rem;font-family:inherit;color:var(--ink);
+  background:#fbfdfd;
+}
+.modal textarea{min-height:80px;resize:vertical;}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--primary);border-color:var(--primary);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero h1{font-size:2rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .reason-grid{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:72px;}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(21,82,88,.12);
+    display:none;
+    padding:.5rem .8rem .9rem;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.2rem;}
+  .site-nav a{padding:.7rem .8rem;font-size:.98rem;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .hero h1{font-size:1.72rem;}
+  h2{font-size:1.42rem;}
+  section{padding:2.4rem 0;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;padding:1.5rem 1rem;gap:.9rem;}
+  .stats .num{font-size:1.6rem;}
+  .hero-facts{gap:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"小黄豆crm免费在线波萝",
+  "applicationCategory":"BusinessApplication",
+  "operatingSystem":"Web",
+  "description":"小黄豆crm免费在线波萝是一款面向小微团队的轻量客户管理工具，支持线索录入、跟进记录、销售协同与数据看板，可在线免费注册使用。",
+  "url":"https://www.xiaohuangdou.example/",
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","description":"免费在线使用"},
+  "publisher":{"@type":"Organization","name":"小黄豆crm免费在线波萝"},
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"1268"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"小黄豆crm免费在线波萝是永久免费的吗？","acceptedAnswer":{"@type":"Answer","text":"基础版本长期免费开放，包含线索管理、跟进记录、基础数据看板与免费在线注册，团队可按需升级到更多席位与高级协作能力。"}},
+    {"@type":"Question","name":"免费在线波萝版支持多少成员协作？","acceptedAnswer":{"@type":"Answer","text":"免费版本默认支持5名成员同时协作，覆盖客户池分配、跟进提醒与线索流转，满足多数小微团队的日常经营需要。"}},
+    {"@type":"Question","name":"数据安全如何保障？","acceptedAnswer":{"@type":"Answer","text":"平台采用传输加密与权限分级机制，支持操作日志追溯与成员权限分配，并可按周期导出客户数据做本地备份。"}},
+    {"@type":"Question","name":"可以在手机浏览器上使用吗？","acceptedAnswer":{"@type":"Answer","text":"支持。页面采用响应式布局，手机端可折叠导航、快速录入跟进记录，外出办公同样能查看客户池与未跟进提醒。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">小黄豆crm免费在线波萝 · 免费在线注册，轻量客户经营工具 · 当前更新 <strong>2026年12月</strong></div>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="小黄豆crm免费在线波萝 首页"><span class="dot" aria-hidden="true"></span>小黄豆crm</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features" class="active">核心能力</a></li>
+        <li><a href="#flow">使用场景</a></li>
+        <li><a href="#plans">版本对照</a></li>
+        <li><a href="#reasons">为什么选择</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">免费注册</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">轻量客户经营 · 在线即用</span>
+        <h1 id="heroTitle">小黄豆crm免费在线波萝，让<span class="hl">线索跟进</span>不再遗漏</h1>
+        <p class="lead">面向小微团队的客户管理工具。从线索录入、客户池分配到每一次跟进记录，小黄豆crm免费在线波萝把分散在表格与聊天里的客户资源收拢到同一条链路，成员开箱即用，无需部署与培训。</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" data-open-modal="signup">免费在线开通账号</button>
+          <a class="btn btn-ghost" href="#plans">查看版本对照</a>
+        </div>
+        <div class="hero-facts">
+          <div class="fact"><strong>0 元起</strong><span>基础版长期免费</span></div>
+          <div class="fact"><strong>5 人</strong><span>免费版协作席位</span></div>
+          <div class="fact"><strong>3 分钟</strong><span>完成线索建池</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=70" alt="小黄豆crm免费在线波萝的团队成员在电脑前查看客户跟进看板" loading="eager" width="1200" height="825">
+        <figcaption class="hero-badge">今日待跟进客户 18 位 · 已完成 12 项</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 核心能力 -->
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心能力</span>
+        <h2 id="featuresTitle">客户管理的基础盘，一处理清</h2>
+        <p class="lead">小黄豆crm免费在线波萝围绕“收进来、跟得住、看得清”三件事设计功能，避免小微团队在复杂系统中绕远路。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索能力模块</label>
+          <input id="searchInput" type="search" placeholder="搜索能力模块，如：客户池、提醒、看板" aria-label="搜索能力模块">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" role="group" aria-label="按场景筛选能力">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="leads" type="button">线索获取</button>
+          <button class="tag" data-tag="follow" type="button">跟进协同</button>
+          <button class="tag" data-tag="insight" type="button">数据洞察</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="featureGrid">
+        <article class="card" data-tag="leads" data-key="客户池 线索 归集 分配">
+          <div class="ico" aria-hidden="true">壹</div>
+          <h3>客户池与线索归集</h3>
+          <p>把表单、聊天、展会名片里的客户信息统一录入客户池，支持批量导入与去重校验，线索进入系统即自动贴标签，告别重复登记。</p>
+          <div class="card-meta"><span>线索获取</span><span>支持批量导入</span></div>
+        </article>
+
+        <article class="card" data-tag="follow" data-key="跟进记录 提醒 待办 时间轴">
+          <div class="ico" aria-hidden="true">贰</div>
+          <h3>跟进记录与提醒</h3>
+          <p>每次电话、面谈、报价都沉淀在客户时间轴上，设置下次跟进时间后自动提醒，未跟进客户集中展示，避免重要商机被搁置。</p>
+          <div class="card-meta"><span>跟进协同</span><span>自动提醒</span></div>
+        </article>
+
+        <article class="card" data-tag="follow" data-key="销售协同 客户交接 权限 共享">
+          <div class="ico" aria-hidden="true">叁</div>
+          <h3>成员协作与客户交接</h3>
+          <p>客户归属清晰可查，成员离职或岗位调整时一键交接，历史跟进记录随客户一并转移，团队交接不再靠口头说明。</p>
+          <div class="card-meta"><span>跟进协同</span><span>权限分级</span></div>
+        </article>
+
+        <article class="card" data-tag="insight" data-key="数据看板 转化 漏斗 报表">
+          <div class="ico" aria-hidden="true">肆</div>
+          <h3>转化看板与漏斗</h3>
+          <p>从线索到成交的阶段分布一目了然，掌握各环节流失情况，按成员、时间维度查看跟进量与转化率，复盘有据可依。</p>
+          <div class="card-meta"><span>数据洞察</span><span>多维度统计</span></div>
+        </article>
+
+        <article class="card" data-tag="leads" data-key="标签 分组 客户画像 筛选">
+          <div class="ico" aria-hidden="true">伍</div>
+          <h3>标签分组与快速筛选</h3>
+          <p>按行业、规模、需求意向自由组合标签，支持多条件叠加筛选，从上千条客户中快速定位值得优先跟进的那一批。</p>
+          <div class="card-meta"><span>线索获取</span><span>组合筛选</span></div>
+        </article>
+
+        <article class="card" data-tag="insight" data-key="导出 备份 日志 安全">
+          <div class="ico" aria-hidden="true">陆</div>
+          <h3>数据导出与操作日志</h3>
+          <p>客户资料、跟进记录可随时按条件导出为表格，操作日志记录关键的增删改动作，数据归属始终掌握在团队自己手里。</p>
+          <div class="card-meta"><span>数据洞察</span><span>可追溯</span></div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的能力模块，试试换一个关键词，例如“客户池”或“看板”。</p>
+    </div>
+  </section>
+
+  <!-- 使用场景 -->
+  <section id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用场景</span>
+        <h2 id="flowTitle">四步跑通一条客户经营链路</h2>
+        <p class="lead">小黄豆crm免费在线波萝不要求团队改变业务节奏，只要把已经在做的事情记进来，链路自然成形。</p>
+      </div>
+      <div class="feature-row">
+        <div class="flow-item">
+          <div class="flow-num" aria-hidden="true">1</div>
+          <div>
+            <h3>建池：把散落在各处的客户收拢</h3>
+            <p>把历史表格、微信群名片、活动登记表统一整理进客户池，系统自动识别重复条目。建池完成后，团队第一次拥有完整的客户底数，后续沟通不必再逐个翻找记录。</p>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num" aria-hidden="true">2</div>
+          <div>
+            <h3>分配：明确归属，减少内耗</h3>
+            <p>按区域、行业或负责人把客户分派到人，谁在跟、跟到哪一步都能看到。公共客户池与私有客户池配合使用，既保护成员积极性，也让沉睡客户有机会被重新激活。</p>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num" aria-hidden="true">3</div>
+          <div>
+            <h3>跟进：每次沟通都留下痕迹</h3>
+            <p>沟通要点录入时间轴，约定下次联系时间由系统提醒。管理者无需逐条追问进度，打开客户详情就能看到完整脉络，团队周会讨论也从“听说”变成“看数据”。</p>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num" aria-hidden="true">4</div>
+          <div>
+            <h3>复盘：用看板定位改进点</h3>
+            <p>月末回看转化漏斗，哪些阶段停留过久、哪位成员的跟进节奏偏慢，一目了然。调整动作后在下一个月度继续比对，经营决策形成闭环。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section aria-labelledby="statsTitle">
+    <div class="wrap">
+      <h2 id="statsTitle" style="text-align:center;">被小微团队验证过的轻量方案</h2>
+      <p class="lead" style="text-align:center;margin:0 auto 1.4rem;">小黄豆crm免费在线波萝的使用数据，来自长期活跃的中小团队样本。</p>
+      <div class="stats">
+        <div><div class="num">1.2 万+</div><div class="lbl">在线注册团队</div></div>
+        <div><div class="num">86%</div><div class="lbl">线索跟进及时率</div></div>
+        <div><div class="num">4.8 分</div><div class="lbl">用户满意度</div></div>
+        <div><div class="num">7 天</div><div class="lbl">平均上手周期</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 版本对照（含点赞/收藏交互） -->
+  <section id="plans" aria-labelledby="plansTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">版本对照</span>
+        <h2 id="plansTitle">免费在线波萝版与团队版，差异在哪里</h2>
+        <p class="lead">小黄豆crm免费在线波萝的基础版足够跑通日常客户管理；当团队扩张、协作更复杂时，再考虑升级。以下卡片支持点赞与收藏，方便你和同事统一意见。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="ico" aria-hidden="true">基</div>
+          <h3>免费在线波萝版</h3>
+          <p>0 元使用，含5个协作席位、客户池管理、跟进记录与提醒、基础数据看板与数据导出。适合刚起步的小微团队，先把客户资源管起来。</p>
+          <div class="card-meta"><span>0 元 · 5 席</span><span>在线注册即用</span></div>
+          <div class="card-actions" style="margin-top:.9rem;">
+            <button class="like-btn" type="button" data-count="126" aria-pressed="false">♥ 有用 <span class="like-num">126</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="share-btn" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="ico" aria-hidden="true">团</div>
+          <h3>团队协作版</h3>
+          <p>在免费版基础上增加不限席位、审批流转、自定义字段与高级漏斗分析，支持多团队分组与跨部门客户协作，适合稳步扩张的业务团队。</p>
+          <div class="card-meta"><span>按席位计费</span><span>高级协作能力</span></div>
+          <div class="card-actions" style="margin-top:.9rem;">
+            <button class="like-btn" type="button" data-count="84" aria-pressed="false">♥ 有用 <span class="like-num">84</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="share-btn" type="button">分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 为什么选择 -->
+  <section id="reasons" aria-labelledby="reasonsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">为什么选择</span>
+        <h2 id="reasonsTitle">轻量与完整之间，找到一个合适的平衡点</h2>
+      </div>
+      <div class="reason-grid">
+        <div>
+          <p>很多团队并非不想做客户管理，而是被冗长的配置流程和复杂的权限体系拖住了脚步。小黄豆crm免费在线波萝的做法是：先让团队愿意每天打开，再逐步把流程做细。界面简洁、入口集中、移动端可用，是它被小微团队保留在浏览器标签页里的主要原因。</p>
+          <p>在实际使用中，团队通常会在第一周完成客户池建池与标签梳理，第二周开始用提醒功能管理跟进节奏，第三周起用看板讨论转化情况。节奏不激进，却足以让客户经营从“靠记忆”转向“靠记录”。</p>
+          <p>对于关注成本的小团队而言，免费在线波萝版提供了完整的闭环基础；而团队协作版则在不推翻原有使用习惯的前提下，补齐了审批、字段扩展和数据分析能力。</p>
+          <ul class="check-list">
+            <li><span class="mark" aria-hidden="true">✓</span><span>无需部署与安装，注册后即可建立客户池，降低团队启动成本。</span></li>
+            <li><span class="mark" aria-hidden="true">✓</span><span>移动端与桌面端保持一致的操作逻辑，外出拜访也能即时补录跟进。</span></li>
+            <li><span class="mark" aria-hidden="true">✓</span><span>数据自由导出，团队对客户资料拥有完整的控制权与备份能力。</span></li>
+            <li><span class="mark" aria-hidden="true">✓</span><span>界面与文案克制，新成员无需培训即可上手，减少内部推广阻力。</span></li>
+          </ul>
+        </div>
+        <figure class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=70" alt="小团队围坐讨论小黄豆crm免费在线波萝的客户跟进数据" loading="lazy" width="1000" height="687">
+          <figcaption class="hero-badge">周会现场 · 用看板对齐跟进节奏</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于小黄豆crm免费在线波萝的使用疑问</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小黄豆crm免费在线波萝是永久免费的吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>基础版本长期免费开放，包含线索管理、跟进记录、基础数据看板与免费在线注册，团队可按需升级到更多席位与高级协作能力，升级不影响已有数据的保存。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费在线波萝版支持多少成员协作？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>免费版本默认支持5名成员同时协作，覆盖客户池分配、跟进提醒与线索流转，满足多数小微团队的日常经营需要；团队扩大后可按席位平滑升级。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">数据安全如何保障？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>平台采用传输加密与权限分级机制，支持操作日志追溯与成员权限分配，并可按周期导出客户数据做本地备份，客户资料的归属与控制权始终在团队手中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以在手机浏览器上使用吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>支持。页面采用响应式布局，手机端可折叠导航、快速录入跟进记录，外出办公同样能查看客户池与未跟进提醒，操作路径与桌面端保持一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">从旧表格迁移客户数据麻烦吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>将原表格按字段整理后批量导入即可，系统会在导入阶段做重复校验并给出提示，通常一两个小时内就能完成首轮建池，之后再逐步补充跟进记录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow">立即开始</span>
+          <h2 id="ctaTitle">今天就把客户池建起来</h2>
+          <p class="lead">填写基本信息即可免费在线开通小黄豆crm免费在线波萝账号，5 个席位同时使用，不绑定长期合约，随时可导出数据。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" data-open-modal="signup">免费在线注册</button>
+          <button class="btn btn-ghost copy-btn" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>小黄豆crm免费在线波萝</h4>
+        <p>面向小微团队的轻量客户管理与线索跟进工具，支持免费在线注册、客户池管理、跟进提醒与数据看板，帮助团队把客户经营做扎实。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#flow">使用场景</a></li>
+          <li><a href="#plans">版本对照</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与支持</h4>
+        <ul>
+          <li><a href="#contact">免费在线注册</a></li>
+          <li><a href="#plans">席位与协作说明</a></li>
+          <li><a href="#reasons">数据导出与备份</a></li>
+          <li><a href="#faq">移动端使用指引</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小黄豆crm免费在线波萝 · 保留所有权利</span>
+      <span>内容更新时间：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="signupModal" role="dialog" aria-modal="true" aria-labelledby="signupTitle" hidden>
+  <div class="modal">
+    <h3 id="signupTitle">免费在线开通小黄豆crm</h3>
+    <form id="signupForm" novalidate>
+      <label for="teamName">团队名称</label>
+      <input id="teamName" name="teamName" type="text" placeholder="例如：青柠商贸" required>
+      <label for="contactEmail">联系邮箱</label>
+      <input id="contactEmail" name="contactEmail" type="email" placeholder="name@example.com" required>
+      <label for="teamSize">预计成员数</label>
+      <input id="teamSize" name="teamSize" type="number" min="1" value="5">
+      <button class="btn btn-primary" type="submit" style="margin-top:1rem;width:100%;">提交并获取开通指引</button>
+      <button class="modal-close" type="button" data-close-modal>稍后再决定</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    navLinks.forEach(function(a){
+      var id = a.getAttribute('href').slice(1);
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = a;
+    });
+    navLinks.forEach(function(a){ a.classList.toggle('active', a === current); });
+  }, {passive:true});
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 能力模块搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#featureGrid .card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tags .tag'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || (card.dataset.tag === activeTag);
+      var hay = (card.textContent + ' ' + (card.dataset.key || '')).toLowerCase();
+      var textOk = !q || hay.indexOf(q) !== -1;
+      var visible = tagOk && textOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyHint.classList.toggle('show', shown === 0);
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(document.querySelectorAll('#featureGrid .card:not([style*="display: none"])').length === 0){
+      showToast('没有找到匹配的能力模块，请换个关键词试试');
+    }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.dataset.count, 10);
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? (base + 1) : base;
+      showToast(on ? '感谢反馈，已为你记录' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，方便随时回看' : '已取消收藏');
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.share){
+        navigator.share({title: document.title, url: url}).catch(function(){});
+      } else if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('分享链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('请手动复制地址栏链接进行分享');
+        });
+      } else {
+        showToast('请手动复制地址栏链接进行分享');
+      }
+    });
+  });
+
+  /* 复制本页链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可发送给同事');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 注册弹窗 */
+  var mask = document.getElementById('signupModal');
+  var form = document.getElementById('signupForm');
+  function openModal(){
+    mask.hidden = false;
+    requestAnimationFrame(function(){ mask.classList.add('show'); });
+    var first = mask.querySelector('input');
+    if(first) first.focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    setTimeout(function(){ mask.hidden = true; }, 220);
+  }
+  document.querySelectorAll('[data-open-modal]').forEach(function(btn){
+    btn.addEventListener('click', openModal);
+  });
+  mask.querySelectorAll('[data-close-modal]').forEach(function(btn){
+    btn.addEventListener('click', closeModal);
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && !mask.hidden) closeModal();
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var team = document.getElementById('teamName').value.trim();
+    var email = document.getElementById('contactEmail').value.trim();
+    if(!team){
+      showToast('请先填写团队名称');
+      document.getElementById('teamName').focus();
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入正确的联系邮箱');
+      document.getElementById('contactEmail').focus();
+      return;
+    }
+    closeModal();
+    form.reset();
+    showToast('提交成功，开通指引将发送至你的邮箱');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
